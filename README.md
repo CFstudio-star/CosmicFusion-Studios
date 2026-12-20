@@ -1,4 +1,4 @@
-# RIFTWAVE STUDIOS — Website starter
+#CosmicFusion STUDIOS — Website starter
 
 A custom, responsive, multi-page static website for a six-founder independent game studio. It uses HTML, CSS and vanilla JavaScript. No paid framework, database, build step, external font, third-party image or API is required.
 
